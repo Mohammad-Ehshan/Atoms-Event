@@ -37,7 +37,7 @@ const Index = () => {
       <AboutSection />
       <ServicesSection />
       <WorkSection />
-      <ClientsSection />
+      {/* <ClientsSection /> */}
       <ApproachSection />
       <QuoteBand />
       <LocationSection />
